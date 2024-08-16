@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/reset.css">
+    <link rel="stylesheet" href="style/footer.css">
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="stylesheet" href="style/post.css">
+    <link rel="stylesheet" href="style/search.css">
+
+    <script src="script/DOMController.js"></script>
+    <script src="script/fetchController.js"></script>
+
+    <script src="script/main.js" defer></script>
+    <title>Document</title>
+</head>
+
+<body>
+<div class="app">
+    <header class="header">
+        <h1 class="header__title">Jesonplosholder</h1>
+    </header>
+    <main class="main">
+        <section class="main__left">
+            <form class="search">
+                <input type="search" class="search__input" name="postName" placeholder="Поиск проектов">
+                <button class="search__button">Поиск</button>
+            </form>
+            <div class="comment">
+                <h2 class="comment__title">Комментарии</h2>
+                <div class="comment__list" id="commentList"></div>
+        </section>
+        <section class="main__right">
+            <div class="post">
+                <h2 class="post__title">Посты из Jesonplosholder</h2>
+                <div class="post__list" id="postList"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <a href="#"> создать проекта: Равшанов Фирдавс</a>
+    </footer>
+</div>
+</body>
+
+</html>

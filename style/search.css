@@ -1,0 +1,23 @@
+.search {
+    display: flex;
+
+    gap: 1rem;
+}
+
+.search__input {
+    padding: 1rem;
+    flex-grow: 1;
+    font-size: 1.5rem;
+
+}
+
+.search__button {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.search__button:hover {
+    background-color: hsl(0, 0%, 64%);
+    color: white;
+}

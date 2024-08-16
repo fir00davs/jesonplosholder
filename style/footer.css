@@ -1,0 +1,13 @@
+.footer {
+    display: flex;
+    padding: 1.5rem;
+    background-color: hwb(0 70% 30%);
+}
+.footer__link {
+   text-decoration: none;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.footer__link:hover {
+    color: hsl(0, 0%, 64%);
+}

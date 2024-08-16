@@ -1,0 +1,12 @@
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: hwb(0 51% 49%);
+}
+.header__title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
